@@ -8,6 +8,7 @@ See kaust on praegu peaaegu tühi. **Nii peabki olema** — see täitub siis, ku
 
 ## Alusta siit
 
+0. **Ühenda aju Claude'iga** — [`UHENDA.md`](UHENDA.md). Ühe korra töö, umbes 15 minutit.
 1. **Ütle oma AI-le:** *„Loe mu aju läbi ja ütle, mis siin on ja mis on veel tühi."*
 2. **Ava [`TEEMAD.md`](TEEMAD.md)** — üheksa teemat, mida su aju sinu kohta teada tahab. Alusta kahest esimesest.
 3. **Ava [`KUIDAS-KASUTADA.md`](KUIDAS-KASUTADA.md)** — valmis laused, mida sa võid otse kopeerida. Sealhulgas küsimused, mida sa ise ajult küsid, kui sinna on juba midagi kogunenud.
