@@ -60,7 +60,7 @@ Brauseris alustab iga uus vestlus GitHubi viimasest versioonist — seal ei pea 
 
 | Kaust | Mis sinna käib |
 |---|---|
-| `skillid/` | Sinu skillid — juhendid korduvate tööde jaoks. Üks on juba sees: riskihindamine. Vt [`skillid/README.md`](skillid/README.md). |
+| `skillid/` | Sinu skillid — juhendid korduvate tööde jaoks. Viis on juba sees: riskihindamine, hommikune ülevaade, kirjuta minu häälega, nädala ülevaade ja veebilehe ülevaatus. Vt [`skillid/README.md`](skillid/README.md). |
 | `riskihindamine/` | Tekib esimesel riskihindamisel: millised tööriistad sul kasutusel on ja kas nad tohivad kliendiandmeid näha. |
 
 **Ja üks koht, mis ei ole siin üldse: agendikonto Drive.** Seal elavad sinu töödokumendid, kliendifailid ja toormaterjal. AI loeb neid konnektoriga. Ajju läheb ainult see, mida sa neist õppisid.
@@ -80,6 +80,19 @@ Brauseris alustab iga uus vestlus GitHubi viimasest versioonist — seal ei pea 
 | Paroolid, API võtmed, ligipääsud | Ei | Ei | Paroolihaldur või turvaline seadistus |
 
 Drive'i faili avamine AI-s tähendab, et AI-pakkuja töötleb selle sisu — ka siis, kui fail GitHubi ei lähe.
+
+### Kliendiandmed ainult DPA-ga teenusesse
+
+**DPA ehk andmetöötlusleping** (GDPR art 28): teenusepakkuja töötleb sinu klientide andmeid sinu eest. Vastutus jääb sulle. Enne kui AI näeb kliendi kirja, pakkumist või arvet, kontrolli, et tööriistal on DPA.
+
+- **Äripakett, mitte isiklik konto.** Claude Team, Google Workspace ja Microsoft 365 äripaketil on DPA olemas. Tasuta ja isiklikel kontodel tavaliselt mitte.
+- **Isiklikul Claude'i kontol (Free, Pro, Max): Settings → Privacy → lülita välja „Help improve Claude".** Siis ei kasutata sinu vestlusi mudeli parandamiseks. Teami paketil seda lülitit pole, seal ei treenita vaikimisi.
+- **ChatGPT-s:** Settings → Data controls → Improve the model for everyone.
+- **Pöidla nupp** vastuse all saadab vestluse teenusepakkujale ka äripaketis. Kliendiandmetega vestluses ära tagasisidet anna.
+- **Tasuta GitHubil DPA-d ei ole.** Seepärast kliendiandmeid ajju ei panda.
+- Iga uue tööriista puhul vaata hinnalehte (mis paketist DPA algab) või ütle AI-le „tee riskihindamine".
+
+*Üldine teadmine, mitte õigusnõu.*
 
 **Destilleeri, ära kalla.** Aju ei ole prügikast. Toorest vestluslogi siia ei panda — pannakse see, mille AI sellest välja võttis.
 

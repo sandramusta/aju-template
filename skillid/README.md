@@ -8,6 +8,14 @@ Iga skill on siin oma kaustas:
 skillid/
   riskihindamine/
     SKILL.md
+  hommikune-ulevaade/
+    SKILL.md
+  kirjuta-minu-haalega/
+    SKILL.md
+  nadala-ulevaade/
+    SKILL.md
+  veebilehe-ulevaatus/
+    SKILL.md
 ```
 
 `SKILL.md` on tavaline tekstifail. **See töötab iga AI-ga** — Claude, ChatGPT, Codex, Manus — sest `AGENTS.md`-s on tabel, mis ütleb igale AI-le, mis skillid sul on ja millal neid kasutada.

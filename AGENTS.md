@@ -52,6 +52,7 @@ Mis failis mis teema elab — vt [`TEEMAD.md`](TEEMAD.md).
 ## Minu seadistus: brauser
 
 - **Aju on GitHubis.** Ma töötan brauseris, mitte arvuti-äpis.
+- **Kui mul agendikontot veel pole, alusta ilma.** Aju töötab ka ainult GitHubis. Töödokumente siis ei loe ega salvesta, küsi mult vajadusel teksti otse vestlusesse (ilma kliendiandmeteta). Agendikonto on hilisem samm.
 - **Töödokumendid on minu agendikonto Drive'is** — eraldi kontol, mis on AI-ga konnektoriga ühendatud. Sealt loed ja sinna salvestad töö tulemused: pakkumised, arved, kliendifailid, toormaterjal.
 - **Minu arvutit sa ei näe, ja see on meelega.** Kui mõni juhend eeldab arvutis olevat kausta, paku Drive'i varianti. Arvuti ühendamine on hilisem eraldi otsus, mille ma teen pärast riskihindamist.
 - **Minu isiklik post ja isiklik Drive ei ole ühendatud.** Kui mõni töö neid vajaks, ütle, mis failid või kirjad tuleks agendikontole tuua.
@@ -73,6 +74,10 @@ Skill on juhend ühe korduva töö jaoks: millal see käivitub, mida teha, mis k
 | Skill | Millal kasutada |
 |---|---|
 | [`riskihindamine`](skillid/riskihindamine/SKILL.md) | Kui ma ütlen „tee riskihindamine", „hinda riske", „kas seda tööriista tohib kliendiandmetega kasutada", või kui ma võtan kasutusele uue tööriista, konnektori või agendi |
+| [`hommikune-ulevaade`](skillid/hommikune-ulevaade/SKILL.md) | Kui ma ütlen „tee hommikune ülevaade", „mis seis on", „millega täna alustada" |
+| [`kirjuta-minu-haalega`](skillid/kirjuta-minu-haalega/SKILL.md) | Kui ma ütlen „kirjuta postitus", „vasta kirjale", „tee sellest postitus", või kui tekst läheb välja minu nime all |
+| [`nadala-ulevaade`](skillid/nadala-ulevaade/SKILL.md) | Kui ma ütlen „tee nädala ülevaade", „mida sel nädalal teha", „anna soovitusi" |
+| [`veebilehe-ulevaatus`](skillid/veebilehe-ulevaatus/SKILL.md) | Kui ma ütlen „vaata leht üle", „kas mu leht on korras", „kuhu andmed lähevad", enne lehe avaldamist või kui lehele lisandub vorm, piksel, analüütika või makse |
 
 **Kui me teeme uue skilli**, pane see kausta `skillid/<nimi>/SKILL.md` ja lisa siia tabelisse üks rida. Vt [`skillid/README.md`](skillid/README.md).
 

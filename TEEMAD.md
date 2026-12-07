@@ -4,6 +4,8 @@ Sa ei pea seda kõike korraga täitma. **Sa ei peagi seda üksinda täitma** —
 
 Siin on teemad. Iga teema juures on kirjas, mida sa võiksid AI-le anda: linke, faile, kuvatõmmiseid — või lihtsalt räägi ja lase AI-l kirjutada.
 
+> **Kui sul äri pole või tahad aju esialgu iseendale:** alusta `HETKESEIS.md` eesmärgist ja kaustast `01-mina/` (kes sa oled, kuidas kirjutad, tulevane mina). Äri kaustad võivad tühjaks jääda, kuni neid vaja läheb.
+
 **Alusta kahest esimesest.** Edasi otsusta ise, sinu tempo — kas kõik korraga ühel pärastlõunal või iga päev natuke. Tegelikult täitub ülejäänu nädala jooksul niikuinii, töö käigus.
 
 ---
